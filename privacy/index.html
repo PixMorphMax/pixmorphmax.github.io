@@ -107,8 +107,8 @@
     </p>
     <ul>
       <li><strong>Only the photos you pick.</strong> You choose photos with Android’s system photo picker, the system
-        file picker, the in-app album, the camera, or by sharing them to PixMorph from another app. The app works only
-        with the photos you selected.</li>
+        file picker, the camera, or by sharing them to PixMorph from another app. The app does not request access to
+        your photo library and works only with the photos you selected.</li>
       <li><strong>Camera through the system camera app.</strong> When you take a photo, PixMorph opens your phone’s
         camera app; the app itself does not request camera permission. The new photo is kept temporarily in the app’s
         private cache so it can be processed.</li>
@@ -132,16 +132,10 @@
       <table>
         <tr><th>Permission</th><th>Why we need it</th></tr>
         <tr>
-          <td>Photos and images<br><span class="muted">(READ_MEDIA_IMAGES and “selected photos” access on Android 13
-            and later; READ_EXTERNAL_STORAGE on Android 12L and earlier)</span></td>
-          <td>Only for the optional in-app album, which lets you browse your photos by folder and pick some to process.
-            On Android 14 and later you can allow access to selected photos only. You can use PixMorph without this
-            permission by choosing photos through the system photo picker or the file picker.</td>
-        </tr>
-        <tr>
-          <td>Storage write access<br><span class="muted">(WRITE_EXTERNAL_STORAGE, Android 9 and earlier only)</span></td>
-          <td>To save the photos and PDFs you create into the Pictures and Documents folders. Newer Android versions
-            do not need this permission.</td>
+          <td>Storage access<br><span class="muted">(READ_EXTERNAL_STORAGE and WRITE_EXTERNAL_STORAGE, Android 9 and
+            earlier only)</span></td>
+          <td>To save the photos and PDFs you create into the Pictures and Documents folders and list them in
+            “My files”. Requested only when you first save a file. Android 10 and later do not need this permission.</td>
         </tr>
         <tr>
           <td>Folders you choose for export<br><span class="muted">(granted in Android’s system folder picker)</span></td>
@@ -151,8 +145,9 @@
       </table>
     </div>
     <p class="muted">
-      The app does not request internet access, and does not request access to your contacts, camera, microphone,
-      call logs, SMS, location or advertising ID.
+      The app does not request internet access, and does not request access to your photo library, contacts, camera,
+      microphone, call logs, SMS, location or advertising ID. Photos reach the app only through the system photo
+      picker, the file picker, the camera app or shares that you start.
     </p>
 
     <h2>4. Information we collect</h2>
